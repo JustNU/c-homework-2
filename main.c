@@ -108,7 +108,7 @@ int main() {
 
     // task 7
     int numOfUnique = 1;
-    int j = 0;
+    int j = 1;
 
     for (int i = 1; i <= lengthExampleArray - 1; i++) {
         for (j = 0; j < i; j++) {
