@@ -49,9 +49,9 @@ int main() {
         if (exampleArray[i] > 0) {
             posValues++;
         } else if (exampleArray[i] == 0) {
-            zeroValues = zeroValues++;
+            zeroValues++;
         } else {
-            negValues = negValues++;
+            negValues++;
         }
     }
 
